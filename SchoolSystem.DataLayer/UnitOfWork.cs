@@ -1,15 +1,15 @@
 ﻿using System;
-using System.Data.SqlClient;
 using SchoolSystem.DataLayer.Entities;
 using SchoolSystem.DataLayer.Repositories;
 using SchoolSystem.DataLayer.Repositories.Interfaces;
 using SchoolSystem.RelationalEngine;
+using Microsoft.Data.SqlClient;
 
 namespace SchoolSystem.DataLayer
 {
     public class UnitOfWork : IUnitOfWork, IDisposable
     {
-        private const string ConnectionString = "Data Source=localhost\\SQLEXPRESS;Integrated Security=True;Initial Catalog=school_database";
+        private const string ConnectionString = "Server=JAKUB;Database=SchoolSystem;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;";
         public IStudentsRepository Students { get; private set; }
 
         public ITeachersRepository Teachers { get; private set; }
